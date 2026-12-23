@@ -281,6 +281,7 @@ class Motor:
 
         # Setup initial values
         perGrainReg = [0 for grain in grains]
+        throatReachedSonic = False
 
         # At t = 0, the motor has ignited
         simRes.channels["time"].addData(0)
